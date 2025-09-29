@@ -3,6 +3,8 @@ from flask import Flask, jsonify, request
 from models import db, Job
 from config import Config
 
+import utils.transport
+import utils.session
 def create_app():
     app = Flask(__name__)
     app.config.from_object(Config)
